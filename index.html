@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070a12">
+  <meta name="description" content="HASSAN X — The Unknown Experience. Explore a futuristic interactive digital universe.">
+  <title>HASSAN X — The Unknown Experience</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="scanlines"></div>
+
+  <section id="intro" class="intro-screen">
+    <div class="intro-grid"></div>
+    <div class="portal-wrap">
+      <div class="portal-ring ring-a"></div><div class="portal-ring ring-b"></div>
+      <div class="portal-ring ring-c"></div><div class="portal-core"><span>X</span></div>
+      <div class="portal-orbit orbit-a"></div><div class="portal-orbit orbit-b"></div>
+    </div>
+    <p class="eyebrow intro-eyebrow">SIGNAL DETECTED // UNKNOWN ORIGIN</p>
+    <h1 class="intro-title">SOMETHING <span>DIFFERENT</span><br>IS WAITING.</h1>
+    <p class="intro-sub">A new dimension of digital exploration.</p>
+    <button id="enterBtn" class="button button-primary enter-button"><span>ENTER THE UNKNOWN</span><b>↗</b></button>
+    <div class="intro-foot"><span>HASSAN X</span><span>INITIALIZING EXPERIENCE</span><span>2027 // v1.0</span></div>
+  </section>
+
+  <main id="experience" class="experience hidden">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="HASSAN X home"><span class="brand-mark">X</span><span>HASSAN <b>X</b><small>THE UNKNOWN EXPERIENCE</small></span></a>
+      <div class="top-status"><i></i> SYSTEM ONLINE <span id="clock">00:00:00</span></div>
+      <button class="icon-button menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </header>
+
+    <nav class="universe-nav" id="universeNav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home"><span>◈</span> PORTAL</a>
+      <a class="nav-link" href="#discovery"><span>✧</span> DISCOVERY</a>
+      <a class="nav-link" href="#creation"><span>⌘</span> CREATION LAB</a>
+      <a class="nav-link" href="#mystery"><span>◎</span> MYSTERY</a>
+      <a class="nav-link" href="#galaxy"><span>✺</span> GALAXY</a>
+      <a class="nav-link" href="#identity"><span>◇</span> IDENTITY</a>
+      <button class="nav-settings" id="openSettings">⚙ SETTINGS</button>
+    </nav>
+
+    <section id="home" class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot"></span> WELCOME, EXPLORER</p>
+        <h2>BEYOND THE<br><span class="gradient-text">ORDINARY.</span></h2>
+        <p class="hero-desc">This is not just a website. It is a world of hidden details, creative tools and unexpected discoveries. Your journey starts here.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#discovery">EXPLORE UNIVERSE <b>↗</b></a><button class="button button-ghost" id="surpriseBtn">SURPRISE ME <span>✦</span></button></div>
+        <div class="hero-metrics"><div><strong>08</strong><small>EXPERIENCE ZONES</small></div><div><strong>∞</strong><small>THINGS TO DISCOVER</small></div><div><strong id="visitCount">01</strong><small>YOUR VISITS</small></div></div>
+      </div>
+      <div class="hero-art" id="heroArt" aria-label="Animated 3D portal illustration">
+        <div class="hero-halo"></div><div class="hero-cube"><div class="cube-face face-front">X</div><div class="cube-face face-back">HX</div><div class="cube-face face-right"></div><div class="cube-face face-left"></div><div class="cube-face face-top"></div><div class="cube-face face-bottom"></div></div>
+        <div class="art-label label-top">UNKNOWN OBJECT <b>№ 001</b></div><div class="art-label label-bottom"><i></i> DIMENSIONAL GATE // ACTIVE</div>
+        <div class="float-chip chip-one">01 / DISCOVER</div><div class="float-chip chip-two">SIGNAL: <b>STRONG</b></div>
+      </div>
+    </section>
+
+    <section id="discovery" class="content-section section-shell">
+      <div class="section-heading"><div><p class="eyebrow">01 — EXPLORE THE UNEXPLORED</p><h2>THE <span>DISCOVERY</span> ROOM</h2></div><p>Choose a portal. Every door leads somewhere different.</p></div>
+      <div class="portal-grid">
+        <button class="portal-card" data-message="You found the Echo Chamber. Listen closely: every discovery begins with curiosity."><span class="card-index">PORTAL 01</span><span class="card-symbol">◉</span><strong>THE ECHO CHAMBER</strong><small>A hidden signal is waiting.</small><b class="card-arrow">↗</b></button>
+        <button class="portal-card" data-message="Welcome to the Silver Archive. Knowledge is the rarest treasure in any universe."><span class="card-index">PORTAL 02</span><span class="card-symbol">▤</span><strong>THE SILVER ARCHIVE</strong><small>Fragments of another world.</small><b class="card-arrow">↗</b></button>
+        <button class="portal-card" data-message="The Gravity Room bends the rules. Try moving your pointer across the interface."><span class="card-index">PORTAL 03</span><span class="card-symbol">✧</span><strong>THE GRAVITY ROOM</strong><small>Where motion meets mystery.</small><b class="card-arrow">↗</b></button>
+        <button class="portal-card" data-message="Signal decoded. You have discovered a hidden message: KEEP EXPLORING."><span class="card-index">PORTAL 04</span><span class="card-symbol">⌁</span><strong>THE SIGNAL ROOM</strong><small>Decode the unknown.</small><b class="card-arrow">↗</b></button>
+      </div>
+    </section>
+
+    <section id="creation" class="content-section section-shell">
+      <div class="section-heading"><div><p class="eyebrow">02 — MAKE SOMETHING ORIGINAL</p><h2>THE <span>CREATION</span> LAB</h2></div><p>A small toolkit for your next big idea.</p></div>
+      <div class="lab-grid">
+        <article class="glass-panel text-lab"><div class="panel-top"><span>01 / TEXT TRANSMITTER</span><span class="live-tag">READY</span></div><h3>Transmit a message.</h3><textarea id="messageInput" maxlength="180" placeholder="Write your message here..."></textarea><div class="lab-actions"><button class="button button-primary small-button" id="transmitBtn">TRANSMIT ↗</button><button class="button button-ghost small-button" id="clearMessage">CLEAR</button></div><p class="output-line" id="messageOutput">Your transmission will appear here.</p></article>
+        <article class="glass-panel color-lab"><div class="panel-top"><span>02 / CHROMA ENGINE</span><span class="live-tag">LIVE</span></div><h3>Generate a color world.</h3><div class="color-preview" id="colorPreview"><span>NEON SPECTRUM</span></div><div class="color-controls"><label>Primary <input type="color" id="colorOne" value="#37cfff"></label><label>Secondary <input type="color" id="colorTwo" value="#9b6bff"></label></div><button class="button button-ghost small-button" id="copyColors">COPY COLOR CODES</button></article>
+      </div>
+    </section>
+
+    <section id="mystery" class="content-section section-shell">
+      <div class="section-heading"><div><p class="eyebrow">03 — NOT EVERYTHING IS VISIBLE</p><h2>THE <span>MYSTERY</span> ROOM</h2></div><p>Three clues. One secret. Can you find it?</p></div>
+      <div class="mystery-panel glass-panel"><div class="mystery-orb">?</div><div class="mystery-copy"><p class="eyebrow">CLASSIFIED // ACCESS LEVEL 01</p><h3>THE FIRST ENIGMA</h3><p>I have keys but open no locks. I have space but no room. What am I?</p><div class="answer-row"><input id="riddleAnswer" type="text" placeholder="Enter your answer..." autocomplete="off"><button class="button button-primary small-button" id="answerBtn">UNLOCK</button></div><p id="riddleFeedback" class="feedback" aria-live="polite">A clue: you use it to communicate with a computer.</p></div></div>
+    </section>
+
+    <section id="galaxy" class="content-section section-shell">
+      <div class="section-heading"><div><p class="eyebrow">04 — MAP THE IMPOSSIBLE</p><h2>THE DIGITAL <span>GALAXY</span></h2></div><p>Select a world to reveal its coordinates.</p></div>
+      <div class="galaxy-panel glass-panel"><div class="galaxy-map"><div class="galaxy-lines"></div><div class="planet planet-a selected" data-planet="NOVA-7"><i></i><span>NOVA-7</span></div><div class="planet planet-b" data-planet="ECHO-3"><i></i><span>ECHO-3</span></div><div class="planet planet-c" data-planet="VANTA-9"><i></i><span>VANTA-9</span></div><div class="planet planet-d" data-planet="LYRA-2"><i></i><span>LYRA-2</span></div><div class="galaxy-core">HX</div></div><div class="planet-info"><p class="eyebrow">SELECTED DESTINATION</p><h3 id="planetName">NOVA-7</h3><p id="planetDescription">A bright world of new beginnings and unexplored ideas.</p><div class="coordinates">SECTOR <b id="planetCoordinates">07 / 24 / 01</b></div></div></div>
+    </section>
+
+    <section id="identity" class="content-section section-shell">
+      <div class="section-heading"><div><p class="eyebrow">05 — MAKE THIS WORLD YOURS</p><h2>THE <span>IDENTITY</span> ROOM</h2></div><p>Create your explorer identity on this device.</p></div>
+      <div class="identity-panel glass-panel"><div class="avatar" id="avatarPreview">X</div><div class="identity-form"><label for="nickname">EXPLORER NAME</label><input id="nickname" maxlength="22" placeholder="Enter a nickname"><label for="avatarSelect">AVATAR SYMBOL</label><select id="avatarSelect"><option>X</option><option>✦</option><option>◈</option><option>⚡</option><option>✧</option></select><button class="button button-primary small-button" id="saveIdentity">SAVE IDENTITY ↗</button><p id="identityStatus" class="feedback">Your identity is stored locally in this browser.</p></div></div>
+    </section>
+
+    <footer class="footer section-shell"><div class="footer-brand">HASSAN <b>X</b></div><p>BEYOND THE SCREEN. BEYOND THE ORDINARY.</p><span>© 2027 HASSAN X — THE UNKNOWN EXPERIENCE</span><a href="#home">BACK TO TOP ↑</a></footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="settingsModal" aria-hidden="true"><div class="settings-modal glass-panel"><button class="modal-close" id="closeSettings" aria-label="Close settings">×</button><p class="eyebrow">SYSTEM CONFIGURATION</p><h2>CONTROL DECK</h2><label class="setting-row">Ambient sound <input type="checkbox" id="soundToggle"></label><label class="setting-row">Reduce motion <input type="checkbox" id="motionToggle"></label><label class="setting-row">Neon intensity <input type="range" id="glowRange" min="1" max="10" value="7"></label><button class="button button-primary" id="settingsDone">SAVE SETTINGS</button><p class="modal-note">Sound is generated in your browser and starts only after you enable it.</p></div></div>
+</body>
+</html>
