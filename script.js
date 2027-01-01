@@ -56,7 +56,32 @@
     const count = Number(getStored("hxVisits") || 0) + 1;
     setStored("hxVisits", count); $("#visitCount").textContent = String(count).padStart(2,"0");
   }
-  $("#enterBtn").addEventListener("click", enterExperience);
+  const enterButton = document.getElementById("enterBtn");
+
+if (enterButton) {
+  enterButton.addEventListener("click", function (event) {
+    event.preventDefault();
+
+    intro.classList.add("leaving");
+
+    setTimeout(() => {
+      intro.classList.add("hidden");
+      experience.classList.remove("hidden");
+      window.scrollTo(0, 0);
+    }, 650);
+
+    const count = Number(getStored("hxVisits") || 0) + 1;
+    setStored("hxVisits", count);
+
+    const visitCounter = document.getElementById("visitCount");
+
+    if (visitCounter) {
+      visitCounter.textContent = String(count).padStart(2, "0");
+    }
+  });
+} else {
+  alert("ERROR: ENTER button nahi mila!");
+}
   // Also allow keyboard activation through the native button.
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     document.body.classList.add("reduce-motion");
